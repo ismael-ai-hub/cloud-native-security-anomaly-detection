@@ -96,7 +96,34 @@ I verified that the Docker image was successfully created locally.
 
 Image name:
 
-```text
 cloud-security-api:0.1
 
 This confirms that the FastAPI anomaly detection API can be packaged as a container image and prepared for deployment on cloud platforms such as EC2, ECS, or Kubernetes.
+
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+2026-07-10
+
+## Phase 3 — First AWS EC2 deployment
+
+I deployed the Dockerized FastAPI security anomaly detection API on an Amazon EC2 instance.
+
+The deployment used:
+
+- Amazon Linux 2023;
+- Docker;
+- GitHub repository cloning;
+- Security Group allowing SSH from my IP;
+- Security Group allowing API access on port 8000;
+- Docker container running the FastAPI application.
+
+I successfully accessed the API from the browser using the EC2 public IPv4 address:
+
+http://public ipv4:8000/health
+
+
+The API returned:
+
+{"status":"healthy"}
+
+This confirms that the application can run locally, inside Docker, and on an AWS EC2 instance.

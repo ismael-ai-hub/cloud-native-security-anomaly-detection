@@ -1,11 +1,6 @@
 
 ## 2. `interview-notes.md`
 
-This file is for your future interviews.
-
-Add this:
-
-```markdown
 # Interview Notes
 
 ## How I explain this project
@@ -31,7 +26,6 @@ This project demonstrates:
 
 When running Pytest, I received:
 
-```text
 ModuleNotFoundError: No module named 'app'
 
 --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
@@ -51,8 +45,6 @@ I started with rule-based anomaly detection because it is explainable, testable,
 Later, I plan to add machine learning-based anomaly detection after the event collection and logging pipeline becomes stable.
 
 
-NOTE: This is important because in an interview, if someone asks “Why not AI immediately?”, your answer will be strong.
-
 --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
 ## Docker milestone
@@ -67,3 +59,29 @@ This allows the same FastAPI application to run consistently on:
 - Kubernetes in a later phase.
 
 This is important because cloud engineering often involves packaging applications into containers and deploying them across different environments.
+
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+2026-07-10
+
+## EC2 deployment milestone
+
+I deployed my Dockerized FastAPI API on an Amazon EC2 instance.
+
+The deployment process included:
+
+- creating an EC2 instance;
+- configuring a security group;
+- connecting by SSH using a private key;
+- fixing private key permissions on Windows;
+- installing Docker on Amazon Linux 2023;
+- cloning the GitHub repository;
+- building the Docker image on EC2;
+- running the container;
+- exposing the application on port 8000.
+
+This gave me practical experience with EC2, SSH, security groups, Docker deployment, and basic cloud networking.
+
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+

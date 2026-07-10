@@ -1,9 +1,6 @@
 
 ## 5. `security-decisions.md`
 
-Add this:
-
-```markdown
 # Security Decisions
 
 ## Decision 1 — Start with security event modeling
