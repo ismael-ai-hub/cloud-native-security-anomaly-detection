@@ -127,3 +127,28 @@ The API returned:
 {"status":"healthy"}
 
 This confirms that the application can run locally, inside Docker, and on an AWS EC2 instance.
+
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+## Phase 4 — S3 event export
+
+I added S3 export support to the FastAPI security anomaly detection API.
+
+The application now exposes:
+
+- `POST /events/export`
+
+This endpoint exports collected security events to an S3 bucket.
+
+The EC2 instance uses an IAM role to access S3, instead of hardcoded AWS access keys. This follows a more secure cloud engineering practice.
+
+Successful export example:
+
+"json"
+
+{
+  "exported": true,
+  "bucket": "cloud-security-anomaly-logs",
+  "key": "security-events/events-2026-07-20T19-19-58Z.json",
+  "event_count": 65
+}

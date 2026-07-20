@@ -84,4 +84,17 @@ This gave me practical experience with EC2, SSH, security groups, Docker deploym
 
 --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
+## S3 export milestone
 
+I implemented an S3 export feature to store collected security events in cloud object storage.
+
+Instead of using AWS access keys in the code, I attached an IAM role to the EC2 instance and granted least-privilege permissions to write to the project S3 bucket.
+
+This demonstrates practical understanding of:
+
+- IAM roles for EC2;
+- least-privilege access;
+- S3 object storage;
+- cloud log/event storage;
+- secure credential management;
+- application-to-AWS service integration.

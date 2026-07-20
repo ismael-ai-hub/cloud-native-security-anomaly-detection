@@ -26,3 +26,13 @@ Machine learning will be added later after event collection and logging are stab
 When the application is deployed to AWS, it should use IAM roles instead of hardcoded access keys.
 
 This follows AWS security best practices and reduces the risk of credential leakage.
+
+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+## Decision — Use IAM role instead of AWS access keys
+
+For S3 export, the application uses the IAM role attached to the EC2 instance.
+
+I avoided hardcoding AWS access keys in the source code or environment files.
+
+This reduces the risk of credential leakage and follows AWS security best practices.
