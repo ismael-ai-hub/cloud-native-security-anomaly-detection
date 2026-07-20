@@ -1,3 +1,4 @@
+from app.s3_logger import S3EventLogger
 from fastapi import FastAPI
 from app.models import SecurityEvent
 from app.anomaly_detector import RuleBasedAnomalyDetector
@@ -10,6 +11,7 @@ app = FastAPI(
 
 events: list[SecurityEvent] = []
 detector = RuleBasedAnomalyDetector()
+s3_logger = S3EventLogger()
 
 
 @app.get("/")
@@ -45,3 +47,8 @@ def list_events():
 @app.get("/anomalies")
 def list_anomalies():
     return detector.list_anomalies()
+
+
+@app.post("/events/export")
+def export_events_to_s3():
+    return s3_logger.export_events(events)
