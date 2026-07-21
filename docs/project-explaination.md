@@ -98,3 +98,14 @@ This demonstrates practical understanding of:
 - cloud log/event storage;
 - secure credential management;
 - application-to-AWS service integration.
+
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+
+## CloudWatch logging milestone
+
+I added CloudWatch logging to improve operational visibility.
+
+The Docker container logs from the FastAPI application are sent to CloudWatch Logs using the CloudWatch Agent installed on EC2.
+
+This demonstrates that the project is not only deployed, but also observable. In cloud engineering, monitoring and logging are essential for troubleshooting, reliability, cost control, and production readiness.

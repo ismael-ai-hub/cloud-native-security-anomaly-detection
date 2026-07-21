@@ -36,3 +36,13 @@ For S3 export, the application uses the IAM role attached to the EC2 instance.
 I avoided hardcoding AWS access keys in the source code or environment files.
 
 This reduces the risk of credential leakage and follows AWS security best practices.
+
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+## Decision — Use IAM role for CloudWatch logging
+
+The EC2 instance uses an IAM role with CloudWatch permissions instead of static AWS credentials.
+
+This follows the same secure access pattern used for S3 export.
+
+I also configured a 1-week CloudWatch log retention policy to reduce unnecessary storage and control costs.

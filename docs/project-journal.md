@@ -152,3 +152,15 @@ Successful export example:
   "key": "security-events/events-2026-07-20T19-19-58Z.json",
   "event_count": 65
 }
+
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+## Phase 5 — CloudWatch logging
+
+I configured Amazon CloudWatch Agent on the EC2 instance to collect Docker container logs and send them to CloudWatch Logs.
+
+The application logs are stored in the CloudWatch log group: /cloud-security-api/docker
+
+I also configured a 1-week retention policy to avoid storing logs indefinitely and to help control costs.
+
+This improves observability and allows troubleshooting application behavior from the AWS Console.
